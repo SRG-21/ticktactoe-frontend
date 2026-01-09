@@ -5,8 +5,6 @@ import { MessageHandlerClass } from './MessageHandler';
 export class WebSocketClient {
   private ws: WebSocket | null = null;
   private url: string = '';
-  private playerId: string = '';
-  private token: string = '';
   private status: ConnectionStatus = 'disconnected';
   private reconnectManager = new ReconnectManager();
   private messageHandler = new MessageHandlerClass();
@@ -19,9 +17,6 @@ export class WebSocketClient {
   public onStatusChange: ((status: ConnectionStatus) => void) | null = null;
 
   connect(gameId: string, playerId: string, token: string): void {
-    this.playerId = playerId;
-    this.token = token;
-    
     const wsURL = import.meta.env.VITE_WS_URL || 'ws://localhost:3000/ws';
     console.log('🔧 VITE_WS_URL from env:', import.meta.env.VITE_WS_URL);
     console.log('🔧 Using WebSocket URL:', wsURL);

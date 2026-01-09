@@ -1,6 +1,5 @@
 import { useEffect, useRef } from 'react';
 import { useGameStore } from '@/store/gameStore';
-import { Board } from '@/types/game';
 import { WorkerResponse } from '@/ai/minimax.worker';
 import { generateMoveExplanation } from '@/ai/teacher';
 import { AI_MOVE_DELAY } from '@/utils/constants';

@@ -2,7 +2,7 @@ import { Board } from '@/types/game';
 import { MoveExplanation } from './types';
 import { getBestMove, getAllMovesWithScores } from './minimax';
 import { CELL_LABELS } from '@/utils/constants';
-import { checkWinner, getLegalMoves, makeMove, getOpponent } from '@/utils/board';
+import { checkWinner, makeMove, getOpponent } from '@/utils/board';
 import { countThreats, hasForkOpportunity } from './heuristics';
 
 export function generateMoveExplanation(
@@ -102,7 +102,6 @@ export function generatePostGameAnalysis(
   }
   
   // Analyze where player went wrong
-  const aiPlayer = getOpponent(playerSymbol);
   let analysis = "Analysis: ";
   
   // Find first suboptimal move

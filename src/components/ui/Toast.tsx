@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useUIStore, Toast as ToastType } from '@/store/uiStore';
 import clsx from 'clsx';
