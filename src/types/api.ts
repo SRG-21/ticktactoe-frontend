@@ -4,6 +4,29 @@ export interface RegisterResponse {
   displayName?: string;
 }
 
+export interface SignUpResponse {
+  userId: string;
+  playerId: string;
+  email: string;
+  displayName: string;
+  token: string;
+}
+
+export interface SignInResponse {
+  userId: string;
+  playerId: string;
+  email: string;
+  displayName: string;
+  token: string;
+}
+
+export interface MeResponse {
+  userId: string;
+  playerId: string;
+  email: string;
+  displayName: string;
+}
+
 export interface CreateGameResponse {
   gameId: string;
   hostId: string;
